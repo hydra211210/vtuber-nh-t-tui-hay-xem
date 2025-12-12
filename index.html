@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danh Sách VTuber</title>
+    <style>
+        /* MÀU SẮC CHỦ ĐẠO */
+        :root {
+            --background-color: #E6E6FA; /* Tím Lavender Pastel */
+            --text-color: #FFB6C1; /* Hồng Nhạt Pastel (Light Pink) */
+            --highlight-color: #C6538C; /* Hồng Đậm hơn cho chi tiết */
+            --card-background: rgba(255, 255, 255, 0.9); /* Nền thẻ hơi trong suốt */
+        }
+
+        body {
+            background-color: var(--background-color);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* TIÊU ĐỀ */
+        h1 {
+            color: var(--highlight-color);
+            font-size: 3em;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+            margin-bottom: 40px;
+        }
+
+        /* DANH SÁCH (CONTAINER) */
+        .vtuber-list {
+            list-style: none;
+            padding: 0;
+            max-width: 600px;
+            width: 100%;
+        }
+
+        /* TỪNG MỤC TRONG DANH SÁCH (LIST ITEM) */
+        .vtuber-item {
+            background-color: var(--card-background);
+            border-radius: 15px;
+            margin-bottom: 20px;
+            padding: 20px 30px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .vtuber-item:hover {
+            transform: translateY(-5px); /* Hiệu ứng nâng nhẹ khi di chuột */
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        /* TÊN VTUBER */
+        .vtuber-name {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: var(--highlight-color); /* Tên nổi bật hơn
