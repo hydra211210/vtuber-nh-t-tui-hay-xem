@@ -3,60 +3,73 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Danh Sách VTuber</title>
+    <title>Bio | Kyu_moe</title>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
     <style>
-        /* MÀU SẮC CHỦ ĐẠO */
+        /* --- Định nghĩa Màu Pastel --- */
         :root {
-            --background-color: #E6E6FA; /* Tím Lavender Pastel */
-            --text-color: #FFB6C1; /* Hồng Nhạt Pastel (Light Pink) */
-            --highlight-color: #C6538C; /* Hồng Đậm hơn cho chi tiết */
-            --card-background: rgba(255, 255, 255, 0.9); /* Nền thẻ hơi trong suốt */
+            --mau-nen: #f3e9f8;         /* Tím Lavender Pastel Rất Nhạt */
+            --mau-nen-vien: #d8b4e1;    /* Tím Pastel Trung Bình */
+            --mau-chu-chinh: #4d3a58;   /* Tím đậm (dễ đọc) */
+            --mau-chu-diem-nhan: #ffb880; /* Cam Pastel (Peach/Salmon) */
+            --mau-phan-cach: #c09cc7;   /* Tím Pastel hơi đậm */
+            --font-chinh: 'Quicksand', sans-serif; /* Font mềm mại, hiện đại */
         }
 
+        /* --- Phong cách Toàn Trang --- */
         body {
-            background-color: var(--background-color);
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--mau-nen);
+            font-family: var(--font-chinh);
+            color: var(--mau-chu-chinh);
             margin: 0;
-            padding: 40px 20px;
+            padding: 20px;
             display: flex;
-            flex-direction: column;
+            justify-content: center;
             align-items: center;
             min-height: 100vh;
         }
 
-        /* TIÊU ĐỀ */
-        h1 {
-            color: var(--highlight-color);
-            font-size: 3em;
-            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
-            margin-bottom: 40px;
-        }
-
-        /* DANH SÁCH (CONTAINER) */
-        .vtuber-list {
-            list-style: none;
-            padding: 0;
-            max-width: 600px;
+        /* --- Khung Bio Card --- */
+        .bio-card {
             width: 100%;
+            max-width: 450px;
+            background-color: #ffffff;
+            border: 3px solid var(--mau-nen-vien);
+            padding: 30px 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            text-align: center;
         }
 
-        /* TỪNG MỤC TRONG DANH SÁCH (LIST ITEM) */
-        .vtuber-item {
-            background-color: var(--card-background);
-            border-radius: 15px;
-            margin-bottom: 20px;
-            padding: 20px 30px;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        /* --- Tên Chủ Đạo --- */
+        .name {
+            font-size: 2.5em;
+            font-weight: 700;
+            color: var(--mau-chu-diem-nhan); /* Tên màu Cam Pastel */
+            margin-bottom: 5px;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.05);
         }
 
-        .vtuber-item:hover {
-            transform: translateY(-5px); /* Hiệu ứng nâng nhẹ khi di chuột */
-            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        /* --- Dải Phân Cách --- */
+        .divider {
+            color: var(--mau-phan-cach);
+            font-size: 0.9em;
+            margin: 20px 0;
+            white-space: pre-wrap; /* Quan trọng để giữ nguyên định dạng bạn cung cấp */
         }
 
-        /* TÊN VTUBER */
-        .vtuber-name {
-            font-size: 1.5em;
-            font-weight: bold;
-            color: var(--highlight-color); /* Tên nổi bật hơn
+        /* --- Thông tin Chi tiết --- */
+        .info-section {
+            text-align: left;
+            margin-bottom: 25px;
+            font-size: 1.1em;
+        }
+
+        .info-item {
+            display: flex;
+            margin-bottom: 10px;
+        }
+
+        .info-item span:first-child {
+            font-weight: 700;
+            width: 10
